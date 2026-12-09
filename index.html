@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ReplyReady Reviews</title>
+<meta name="claude:search" content="Website for a local Google review reply service. A visitor reads how replies get written, approved by the owner and posted, what the monthly price includes, what the service never does, and common questions. White page with a warm yellow band showing a review, an approval email and the posted reply side by side. Similar to a small-business service landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ReplyReady Reviews replies to every new Google review for local businesses in Burbank. You approve each reply before it goes up. $149 a month, no contract.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday small-business service: calm, local, plain-spoken
+   IDEA a review's journey: the review, the reply in the owner's inbox, the reply posted
+   PICTURE three stations on one route across a full-width yellow band
+   COLOUR white ground, ink #101418, review-star yellow #ffd84a, slate; night #101418
+   TYPE Manrope 800 for titles, Manrope 400/500 for text
+   LAYOUT nav; title and ask across the top; yellow route band beneath; sections in columns; phone stacks the route vertically */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--slate:light-dark(#56616d,#a3aeb9);--line:light-dark(#e3e6ea,#2a333c);--card:light-dark(#ffffff,#182028);--soft:light-dark(#f5f6f8,#151c23);--sun:#ffd84a;--sunink:#101418;--star:#f2b200}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,38px)}h3{font-size:19px;line-height:1.25;letter-spacing:-.01em}
+p{margin:0}a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;white-space:nowrap}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--star);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:18px max(5vw,16px);max-width:calc(1180px + 10vw);margin-inline:auto}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;text-decoration:none;letter-spacing:-.01em}
+.logo svg{flex:none}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0;font-weight:500;color:var(--slate)}
+.nav ul a{text-decoration:none;display:inline-block;padding:10px 0}
+.nav ul a:hover{color:var(--ink)}
+</style>
+<nav class="nav" aria-label="Main">
+  <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#ffd84a"/><path d="M8 10.5h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-8l-4.5 3.5V20.5H8a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2z" fill="#101418"/><path d="M11 15.6l2.4 2.2 4.8-4.6" fill="none" stroke="#ffd84a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>ReplyReady Reviews</a>
+  <ul>
+    <li><a href="#how">How it works</a></li>
+    <li><a href="#price">Price</a></li>
+    <li><a href="#faq">Questions</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<style>
+.hero{padding-top:clamp(20px,3vw,40px);padding-bottom:clamp(28px,3.5vw,44px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+.hero h1{font-size:clamp(34px,4.6vw,52px)}
+.hero .lede{font-size:18px;color:var(--slate);max-width:34em}
+.hero .ask{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+.hero .ask span{color:var(--slate);font-size:15px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <h1>Every Google review answered. You approve each reply before it goes up.</h1>
+    <div style="display:grid;gap:18px">
+      <p class="lede">I write a reply to every new review on your Google profile within 48 hours, in your voice. You read it in your email, answer OK, and it's posted.</p>
+      <div class="ask"><a class="btn" href="mailto:sonn@replyreadyreviews.com?subject=Reviews%20for%20my%20business">Email Sonn</a><span>sonn@replyreadyreviews.com</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.route{background:var(--sun);color:var(--sunink)}
+.route .wrap{position:relative}
+.stops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;position:relative}
+.stops::before{content:"";position:absolute;left:8%;right:8%;top:22px;height:4px;background:var(--sunink);border-radius:2px}
+.stop{display:grid;grid-template-rows:auto 1fr;gap:16px;position:relative}
+.when{justify-self:start;background:var(--sunink);color:var(--sun);font-weight:700;font-size:15px;padding:10px 16px;border-radius:999px;white-space:nowrap}
+.card{background:var(--card);color:var(--ink);border-radius:16px;padding:20px;box-shadow:0 1px 0 rgba(16,20,24,.08),0 10px 24px -14px rgba(16,20,24,.45);display:grid;gap:12px;align-content:start}
+.who{display:flex;align-items:center;gap:10px}
+.av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;flex:none;background:#c9e4ff;color:#0b3a66}
+.av.biz{background:var(--sun);color:var(--sunink)}
+.who b{display:block;font-size:15px;line-height:1.2}.who small{color:var(--slate);font-size:13px}
+.stars{color:var(--star);letter-spacing:2px;font-size:17px;line-height:1}.stars i{color:var(--line);font-style:normal}
+.q{font-size:15px}
+.mail{border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;display:grid;gap:6px;background:var(--soft)}
+.mail .sub{font-weight:700}
+.mail .draft{border-left:3px solid var(--star);padding-left:10px;color:var(--slate)}
+.okrow{display:flex;justify-content:flex-end}
+.ok{background:var(--ink);color:var(--bg);font-weight:700;font-size:14px;padding:8px 14px;border-radius:14px 14px 4px 14px;animation:pop .5s 1.2s both}
+.resp{border-left:3px solid var(--line);padding-left:12px;display:grid;gap:4px;font-size:14px;animation:rise .6s 2s both}
+.resp b{font-size:13px}
+.tag{justify-self:start;font-size:13px;font-weight:700;color:#0d6b3c;background:#dff5e8;border-radius:999px;padding:4px 10px;animation:rise .6s 2.4s both}
+.sample{margin-top:18px;font-size:13px;opacity:.75}
+@keyframes pop{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:860px){.stops{grid-template-columns:minmax(0,1fr);gap:22px}.stops::before{left:22px;right:auto;top:20px;bottom:20px;width:4px;height:auto}.stop{padding-left:0}}
+</style>
+<section class="band route" id="how" aria-label="How a review gets answered">
+  <div class="wrap">
+    <div class="stops">
+      <div class="stop">
+        <span class="when">A review comes in</span>
+        <div class="card">
+          <div class="who"><span class="av">M</span><div><b>Marisol G.</b><small>2 days ago</small></div></div>
+          <div class="stars" aria-label="3 out of 5 stars">★★★<i>★★</i></div>
+          <p class="q">Loved the conchas, but we waited 20 minutes at the counter on Saturday morning.</p>
+        </div>
+      </div>
+      <div class="stop">
+        <span class="when">Within 48 hours</span>
+        <div class="card">
+          <div class="mail">
+            <span class="sub">New 3-star review: your reply is ready</span>
+            <span class="draft">Thank you, Marisol! We're glad you loved the conchas, and sorry about the wait on Saturday. We're working on a faster weekend line. Hope to see you again soon. – Panadería Luna</span>
+            <span>Answer OK to post it, or tell me what to change.</span>
+          </div>
+          <div class="okrow"><span class="ok">OK, looks good</span></div>
+        </div>
+      </div>
+      <div class="stop">
+        <span class="when">After your OK</span>
+        <div class="card">
+          <div class="who"><span class="av">M</span><div><b>Marisol G.</b><small>2 days ago</small></div></div>
+          <div class="stars" aria-label="3 out of 5 stars">★★★<i>★★</i></div>
+          <p class="q">Loved the conchas, but we waited 20 minutes at the counter on Saturday morning.</p>
+          <div class="resp"><b>Response from the owner</b><span>Thank you, Marisol! We're glad you loved the conchas, and sorry about the wait on Saturday. We're working on a faster weekend line. Hope to see you again soon.</span></div>
+          <span class="tag">Posted on your Google profile</span>
+        </div>
+      </div>
+    </div>
+    <p class="sample">Sample review, business and reply.</p>
+  </div>
+</section>
+
+<style>
+.get .wrap{display:grid;gap:32px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.col{display:grid;gap:10px;align-content:start;border-top:2px solid var(--ink);padding-top:18px}
+.col p{color:var(--slate)}
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) minmax(0,1.3fr);gap:24px;align-items:center;background:var(--soft);border-radius:18px;padding:24px 28px}
+.fig-n{font-size:clamp(40px,5vw,56px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.why p{font-size:15px}
+.why .src{color:var(--slate);font-size:13px}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}.why{grid-template-columns:repeat(2,minmax(0,1fr))}.why>div:last-child{grid-column:1/-1}}
+@media(max-width:460px){.why{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band get">
+  <div class="wrap">
+    <h2>What $149 a month covers</h2>
+    <div class="cols">
+      <div class="col"><h3>A reply to every new review</h3><p>Written for that review, using the reviewer's name and what they said. Good reviews get thanked. Bad ones get a calm, specific answer and an invitation to talk to you directly.</p></div>
+      <div class="col"><h3>More reviews coming in</h3><p>Your direct review link, a QR code card for the counter, and a short email you can send customers asking them to leave a review.</p></div>
+      <div class="col"><h3>A one-page summary each month</h3><p>New reviews, your rating, and every reply posted, so you can see what changed without logging in to anything.</p></div>
+    </div>
+    <div class="why">
+      <div><div class="fig-n">89%</div><p>of people expect a business to reply to its reviews</p></div>
+      <div><div class="fig-n">42%</div><p>said they'd likely skip a business that ignores them</p></div>
+      <div><p>Most owners mean to reply and never get to it. Unanswered reviews are the first thing a new customer sees on your listing.</p><p class="src">Figures: BrightLocal consumer review survey, 2026.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.trust{background:var(--soft)}
+.trust .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}
+.never{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:0}
+.never li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.never li:last-child{border-bottom:1px solid var(--line)}
+.never svg{margin-top:3px}
+.never b{display:block}
+.never span{color:var(--slate);font-size:15px}
+.me{display:grid;gap:14px;align-content:start}
+.me p{color:var(--slate)}
+.me .sig{color:var(--ink);font-weight:700}
+@media(max-width:860px){.trust .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band trust">
+  <div class="wrap">
+    <div>
+      <h2>What I never do</h2>
+      <ul class="never">
+        <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 17L17 5" stroke="currentColor" stroke-width="2"/></svg><div><b>Ask for your Google password</b><span>You add me as a Manager from inside your own Business Profile, and you can remove me whenever you want.</span></div></li>
+        <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 17L17 5" stroke="currentColor" stroke-width="2"/></svg><div><b>Post a reply you haven't approved</b><span>Every reply waits for your OK.</span></div></li>
+        <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 17L17 5" stroke="currentColor" stroke-width="2"/></svg><div><b>Write, buy or remove reviews</b><span>No fake reviews, and no offers to make bad ones disappear for a fee.</span></div></li>
+        <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 17L17 5" stroke="currentColor" stroke-width="2"/></svg><div><b>Ask only happy customers for reviews</b><span>The review link and QR card go to everyone, which is what Google's rules require.</span></div></li>
+        <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 17L17 5" stroke="currentColor" stroke-width="2"/></svg><div><b>Lock you into a contract</b><span>Month to month. Cancel with one email.</span></div></li>
+      </ul>
+    </div>
+    <div class="me">
+      <h2>Who you're working with</h2>
+      <p>I'm Sonn, and I live in Burbank. ReplyReady Reviews is my business. I take care of your Google reviews so you can get back to running the place.</p>
+      <p>You deal with me directly, by email, from the first message to the monthly summary.</p>
+      <p class="sig">Sonn<br><span style="font-weight:500;color:var(--slate)">ReplyReady Reviews, Burbank, CA</span></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.price .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.slab{background:var(--sun);color:var(--sunink);border-radius:20px;padding:28px 30px;display:grid;gap:8px;justify-items:start}
+.amt{font-size:clamp(56px,8vw,84px);font-weight:800;letter-spacing:-.04em;line-height:1;white-space:nowrap}
+.amt small{font-size:22px;letter-spacing:-.01em;font-weight:700}
+.slab p{font-weight:500}
+.incl{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.incl li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px}
+.incl svg{margin-top:4px}
+@media(max-width:760px){.price .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band price" id="price">
+  <div class="wrap">
+    <div class="slab">
+      <div class="amt">$149<small> a month</small></div>
+      <p>No contract. No setup fee. Cancel anytime.</p>
+      <p>Your first 3 replies are free, so you see the work before you pay anything.</p>
+    </div>
+    <div>
+      <h2>One price, everything included</h2>
+      <ul class="incl">
+        <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="var(--star)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Replies to every new Google review, sent to you within 48 hours</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="var(--star)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your 20 most recent unanswered reviews caught up in the first month</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="var(--star)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Review link, QR code card and customer email</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="var(--star)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Monthly one-page summary</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="var(--star)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Billed monthly by card</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 48px;align-items:start}
+.qa details{border-top:1px solid var(--line)}
+.qa details:last-child{border-bottom:1px solid var(--line)}
+.qa summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;font-weight:700;font-size:17px;min-height:44px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";font-size:24px;font-weight:500;color:var(--slate);flex:none}
+.qa details[open] summary::after{content:"–"}
+.qa details p{padding:0 0 18px;color:var(--slate);max-width:62ch}
+@media(max-width:760px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band faq" id="faq">
+  <div class="wrap">
+    <h2>Questions owners ask</h2>
+    <div class="qa">
+      <details open><summary>Do I have to give you my password?</summary><p>No. You add sonn@replyreadyreviews.com as a Manager in your Business Profile's people and access settings. I'll walk you through it by email, and you can remove that access whenever you want.</p></details>
+      <details><summary>What if I don't like a reply?</summary><p>Tell me what to change, in your own words. I'll fix it and send it back. Nothing goes up until you say OK.</p></details>
+      <details><summary>How do you handle bad reviews?</summary><p>Calmly. The reply thanks them, apologizes for the specific problem and invites them to contact you directly. I never argue with a customer or make offers in public. If a review mentions illness, injury or a legal threat, I send it to you first and ask how you want to handle it.</p></details>
+      <details><summary>How do I cancel?</summary><p>Email me. There's no contract and no cancellation fee. Remove my Manager access, and that's it.</p></details>
+      <details><summary>Which businesses do you work with?</summary><p>Local businesses in and around Burbank with a Google Business Profile: restaurants, cafes, salons, dentists, auto shops and more.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--ink);color:var(--bg)}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
+.contact h2{max-width:16em}
+.contact p{opacity:.8;margin-top:10px}
+.contact .btn{background:var(--sun);color:var(--sunink)}
+.contact .addr{display:grid;gap:10px;justify-items:start}
+.contact .addr span{font-weight:700;overflow-wrap:anywhere}
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--slate);display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;max-width:calc(1180px + 10vw);margin-inline:auto}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div><h2>Want your unanswered reviews caught up?</h2><p>Send me your business name. I'll reply with drafts for your three latest reviews, free.</p></div>
+    <div class="addr"><a class="btn" href="mailto:sonn@replyreadyreviews.com?subject=Reviews%20for%20my%20business">Email Sonn</a><span>sonn@replyreadyreviews.com</span></div>
+  </div>
+</section>
+<footer><span>© 2026 ReplyReady Reviews, Burbank, CA</span><span>Not affiliated with Google.</span></footer>
+
+</body>
+</html>
